@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/yassmine el arbi/Downloads/fraud-ai-service-20260523T162806Z-3-001/fraud-ai-service/mlruns/0/25870033d6254756908cc6b1b5deb283/artifacts
+end_time: 1779619572464
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 25870033d6254756908cc6b1b5deb283
+run_name: xgb_v1_smote
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779619572314
+status: 4
+tags: []
+user_id: yassmine el arbi
